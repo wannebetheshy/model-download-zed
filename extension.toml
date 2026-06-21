@@ -1,0 +1,13 @@
+id = "model-download"
+name = "Model Download"
+description = "PoC: download a model file in background"
+version = "0.0.1"
+schema_version = 1
+authors = ["wannebetheshy"]
+repository = "https://github.com/wannebetheshy/model-download-zed"
+
+languages = ["languages/Model"]
+
+[language_servers.model-downloader]
+name = "Model Downloader"
+language = "Model"
